@@ -69,5 +69,5 @@ I am an Information Technology graduate (**B.Sc. Information Technology**, Unive
 ---
 
 ### 📫 Connect With Me
-- 📧 **Email:** [gilbertgrunitzky9@gmail.com](mailto:gilbertgrunitzky9@gmail.com)
+- 📧 **Email:** [fastlinea1@gmail.com](mailto:gilbertgrunitzky9@gmail.com)
 - 💻 **GitHub:** [github.com/grunitzky-gilbert](https://github.com/grunitzky-gilbert)
