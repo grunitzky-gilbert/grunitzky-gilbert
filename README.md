@@ -66,6 +66,10 @@ I am an Information Technology graduate (**B.Sc. Information Technology**, Unive
 ![Gilbert's GitHub Stats](https://github-readme-stats.vercel.app/api?username=grunitzky-gilbert&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=grunitzky-gilbert&layout=compact&theme=tokyonight&hide_border=true)
 
+### 📊 GitHub Activity
+![Gilbert's GitHub Stats](https://github-stats-extended.vercel.app/api?username=grunitzky-gilbert&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=grunitzky-gilbert&layout=compact&theme=tokyonight&hide_border=true)
+
 ---
 
 ### 📫 Connect With Me
